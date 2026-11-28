@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1795879374.29653,
  "last_green": 1795847404.922989,
- "last_run": "2026-11-28T15:48:29.746695+00:00",
- "last_scan": 1795880909.746695,
- "last_yellow": 1795877704.30739,
+ "last_run": "2026-11-28T15:54:52.173535+00:00",
+ "last_scan": 1795881292.173535,
+ "last_yellow": 1795881292.173535,
  "prev": {
   "008081": [
    -26.140778,
@@ -33766,72 +33766,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/UAE9903",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAE9903</b> DWC-AMS-FRA-DWC (?)\n    foreign-to-foreign: AMS (NL) \u2192 FRA (DE)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/OOI04",
-   "hex": "44a7c0",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>ECHO</b> - OOI04 (OO-I04) over W Europe. Seen 136x in 1,509,535 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/KAC674",
-   "hex": "706066",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A338</b> - KAC674 (9K-APF) over Gulf. Seen 150x in 1,509,598 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/ANX1231",
-   "hex": "0d0e26",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>DH8B</b> - ANX1231 (ANX-1231) over Mexico. Seen 278x in 1,509,789 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/ETH3651",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>ETH3651</b> WUH-ADD-ACC-GRU-SCL (B77L)\n    foreign-to-foreign: ACC (GH) \u2192 GRU (BR); GRU (BR) \u2192 SCL (CL)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/KLJ7513",
-   "hex": "503cb8",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B735</b> - KLJ7513 (LY-FLT) over W Europe. Seen 321x in 1,510,564 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/FRF501",
-   "hex": "471a7b",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AT72</b> - FRF501 (HA-KAT) over W Europe. Seen 216x in 1,510,783 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AFR55TT",
-   "hex": "3950cf",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A318</b> - AFR55TT (F-GUGP) over W Europe. Seen 259x in 1,510,970 observations"
-  }
- ],
+ "queue": [],
  "routes": {
   "AAL14": null,
   "AAL2211": null,
@@ -70634,7 +70569,7 @@
   "YANKE41": null,
   "YUBTC": null
  },
- "run": 25574,
+ "run": 25575,
  "seen": {
   "ff:BOX528": 1795877704.30739,
   "ff:ETH3651": 1795880275.03316,
@@ -70674,7 +70609,7 @@
  "stats": {
   "diversions": 0,
   "emergencies": 2,
-  "finds": 24
+  "finds": 32
  },
  "type_counts": {
   "A109": 1408,
