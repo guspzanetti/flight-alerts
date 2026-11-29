@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1795970137.554529,
  "last_green": 1795933918.116938,
- "last_run": "2026-11-29T16:42:21.774040+00:00",
- "last_scan": 1795970541.77404,
- "last_yellow": 1795967568.239344,
+ "last_run": "2026-11-29T17:06:38.630034+00:00",
+ "last_scan": 1795971998.630034,
+ "last_yellow": 1795971998.630034,
  "prev": {
   "00800a": [
    -26.168363,
@@ -37256,16 +37256,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/SDM6225",
-   "hex": "155c24",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>SU95</b> - SDM6225 (RA-89124) over Russia. Seen 227x in 1,534,325 observations"
-  }
- ],
+ "queue": [],
  "routes": {
   "AFL1194": null,
   "AFL1314": null,
@@ -74006,7 +73997,7 @@
   "YANKE41": null,
   "YUBTC": null
  },
- "run": 25979,
+ "run": 25980,
  "seen": {
   "div:UAL2035": 1795964620.385412,
   "div:UAL754": 1795961509.163552,
@@ -74050,7 +74041,7 @@
  "stats": {
   "diversions": 2,
   "emergencies": 0,
-  "finds": 53
+  "finds": 54
  },
  "type_counts": {
   "A109": 1421,
