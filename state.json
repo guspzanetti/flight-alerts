@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1795934667.906009,
  "last_green": 1795933918.116938,
- "last_run": "2026-11-29T06:42:56.425629+00:00",
- "last_scan": 1795934576.425629,
- "last_yellow": 1795931295.999729,
+ "last_run": "2026-11-29T06:58:36.169254+00:00",
+ "last_scan": 1795935516.169254,
+ "last_yellow": 1795935516.169254,
  "prev": {
   "00000a": [
    -26.056046,
@@ -36081,152 +36081,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/ETH638",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>ETH638</b> ADD-SIN-KUL (A359)\n    foreign-to-foreign: SIN (SG) \u2192 KUL (MY)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/@@@@@@@@",
-   "hex": "851d2c",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>D228</b> - @@@@@@@@ (JA34CA) over Japan. Seen 321x in 1,523,885 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/EVA008",
-   "hex": "89913f",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>DH8C</b> - EVA008 (B-15237) over Japan. Seen 186x in 1,523,961 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAL837",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAL837</b> SFO-NRT-KHH (B77W)\n    foreign-to-foreign: NRT (JP) \u2192 KHH (TW)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SHRBLK3",
-   "hex": "a32308",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>NAVI</b> - SHRBLK3 (N301) over Gulf. Seen 245x in 1,524,279 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SHRBLK2",
-   "hex": "a34a87",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>ZZZZ</b> - SHRBLK2 (N311) over Gulf. Seen 49x in 1,524,280 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/BAW16",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>BAW16</b> SYD-SIN-LHR (B77W)\n    foreign-to-foreign: SYD (AU) \u2192 SIN (SG)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/THY16",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>THY16</b> EZE-GRU-IST (A359)\n    foreign-to-foreign: EZE (AR) \u2192 GRU (BR)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/TAM9517",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>TAM9517</b> JNB-DPS (A20N)\n    foreign-to-foreign: JNB (ZA) \u2192 DPS (ID)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/CPA3007",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>CPA3007</b> HKG-NMI-LHR-CDG-HKG (B748)\n    foreign-to-foreign: NMI (IN) \u2192 LHR (GB); LHR (GB) \u2192 CDG (FR)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AZS1511",
-   "hex": "152c2e",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>IL76</b> - AZS1511 (RA-76846) over India. Seen 80x in 1,524,536 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/JSD815",
-   "hex": "472fd0",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>C650</b> - JSD815 (HA-SCU) over W Europe. Seen 301x in 1,524,745 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AFR28XQ",
-   "hex": "3950cf",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A318</b> - AFR28XQ (F-GUGP) over W Europe. Seen 260x in 1,524,748 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/TNU661",
-   "hex": "8a0a84",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AJ27</b> - TNU661 (PK-TJD) over SE Asia. Seen 60x in 1,524,900 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/COSMO06",
-   "hex": "87cde5",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>KC2</b> - COSMO06 (58-1219) over Japan. Seen 214x in 1,525,035 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/VAMPYR04",
-   "hex": "abc123",
-   "icon": "\ud83d\udef8",
-   "kind": "UAV",
-   "photo": true,
-   "text": "<b>VAMPYR04</b> - unmanned aircraft at 13,025 ft over US West"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/QFA1",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>QFA1</b> SYD-SIN-LHR (A388)\n    foreign-to-foreign: SIN (SG) \u2192 LHR (GB)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/THY215",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>THY215</b> IST-GRU-SCL (A359)\n    foreign-to-foreign: GRU (BR) \u2192 SCL (CL)"
-  }
- ],
+ "queue": [],
  "routes": {
   "AFR411A": null,
   "ANZ111": null,
@@ -73194,7 +73049,7 @@
   "YANKE41": null,
   "YUBTC": null
  },
- "run": 25871,
+ "run": 25872,
  "seen": {
   "div:UAL1476": 1795932289.321788,
   "div:UAL2296": 1795928974.6967,
@@ -73228,9 +73083,6 @@
   "rare:472fd0": 1795932922.611373,
   "rare:4ca421": 1795928974.6967,
   "rare:700007": 1795928284.577851,
-  "rare:7c38e2": 1795913750.756287,
-  "rare:7c4511": 1795913750.756287,
-  "rare:7cc668": 1795913750.756287,
   "rare:840d6e": 1795914396.551385,
   "rare:851d2c": 1795931636.197042,
   "rare:87cde5": 1795933253.141222,
@@ -73238,10 +73090,8 @@
   "rare:8a0a84": 1795933253.141222,
   "rare:a32308": 1795932289.321788,
   "rare:a34a87": 1795932289.321788,
-  "rare:a6fb51": 1795913434.308459,
   "rare:a98ac7": 1795928284.577851,
   "rare:c023e4": 1795914064.827382,
-  "rare:e4a5fa": 1795913750.756287,
   "sqk7700:0d1130": 1795928770.961339,
   "sqk7700:ae068c": 1795914142.08721,
   "uav:a98ac7": 1795928284.577851,
@@ -73251,7 +73101,7 @@
  "stats": {
   "diversions": 0,
   "emergencies": 0,
-  "finds": 0
+  "finds": 18
  },
  "type_counts": {
   "A109": 1412,
