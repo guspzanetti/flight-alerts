@@ -1,9 +1,9 @@
 {
- "last_feed_warn": 1796026069.083981,
+ "last_feed_warn": 1796029695.322461,
  "last_green": 1796020493.159795,
- "last_run": "2026-11-30T07:19:05.692514+00:00",
- "last_scan": 1796023145.692514,
- "last_yellow": 1796020182.977405,
+ "last_run": "2026-11-30T09:01:40.631806+00:00",
+ "last_scan": 1796029300.631806,
+ "last_yellow": 1796029300.631806,
  "prev": {
   "008126": [
    -26.576067,
@@ -37156,160 +37156,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/QFA1",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>QFA1</b> SYD-SIN-LHR (A388)\n    foreign-to-foreign: SIN (SG) \u2192 LHR (GB)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/FDX6040",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>FDX6040</b> CAN-SYD (B77L)\n    foreign-to-foreign: CAN (CN) \u2192 SYD (AU)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/ZVM",
-   "hex": "7c8190",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>P750</b> - ZVM (VH-ZVM) over Australia. Seen 119x in 1,547,243 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/WLBY42",
-   "hex": "7cf98d",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>C27J</b> - WLBY42 (A34-001) over Australia. Seen 139x in 1,547,244 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/CLX7337",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>CLX7337</b> HKG-GYD-BUD-LUX (B748)\n    foreign-to-foreign: HKG (HK) \u2192 GYD (AZ); GYD (AZ) \u2192 BUD (HU)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/KLM777",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>KLM777</b> AMS-SXM-POS-AMS (A333)\n    foreign-to-foreign: SXM (SX) \u2192 POS (TT)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AFR83BD",
-   "hex": "3950ce",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A318</b> - AFR83BD (F-GUGO) over W Europe. Seen 263x in 1,547,599 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/RRR7230",
-   "hex": "43c38c",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>R135</b> - RRR7230 (ZZ664) over W Europe. Seen 57x in 1,547,642 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/CEF05G",
-   "hex": "4984b5",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>C295</b> - CEF05G (0481) over W Europe. Seen 114x in 1,547,686 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/HUE6",
-   "hex": "4b19c1",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>FA6X</b> - HUE6 (HB-JTP) over W Europe. Seen 146x in 1,547,690 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SVA856",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>SVA856</b> JED-SIN-DPS (B78X)\n    foreign-to-foreign: SIN (SG) \u2192 DPS (ID)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/JL2450",
-   "hex": "84093e",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AT46</b> - JL2450 (JA02JC) over Japan. Seen 205x in 1,547,792 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/TOK403",
-   "hex": "840d6e",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AT46</b> - TOK403 (JA03QQ) over Japan. Seen 206x in 1,547,855 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/COSMO09",
-   "hex": "87cde4",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>KC2</b> - COSMO09 (58-1218) over Japan. Seen 220x in 1,547,898 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/TM0301",
-   "hex": "0088b3",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>DH8C</b> - TM0301 (ZS-DHA) over S Africa. Seen 190x in 1,548,006 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/61724",
-   "hex": "14f11c",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A148</b> - 61724 (RA-61724) over Russia. Seen 113x in 1,548,019 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/RSD956",
-   "hex": "157710",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>IL96</b> - RSD956 (RA-96016) over Russia. Seen 1x in 1,548,021 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAE3HJ",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAE3HJ</b> DXB-SYD-CHC (A388)\n    foreign-to-foreign: SYD (AU) \u2192 CHC (NZ)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/THY215",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>THY215</b> IST-GRU-SCL (A359)\n    foreign-to-foreign: GRU (BR) \u2192 SCL (CL)"
-  }
- ],
+ "queue": [],
  "routes": {
   "AAL2196": {
    "airline": "AAL",
@@ -74226,7 +74073,7 @@
   "YANKE41": null,
   "YUBTC": null
  },
- "run": 26242,
+ "run": 26243,
  "seen": {
   "div:DAL1766": 1796009946.372107,
   "div:UAL1325": 1796021860.811519,
@@ -74285,7 +74132,7 @@
  "stats": {
   "diversions": 1,
   "emergencies": 0,
-  "finds": 0
+  "finds": 19
  },
  "type_counts": {
   "A109": 1430,
