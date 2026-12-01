@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1796140253.306165,
  "last_green": 1796131547.834482,
- "last_run": "2026-12-01T16:05:21.622909+00:00",
- "last_scan": 1796140935.201594,
- "last_yellow": 1796138335.077193,
+ "last_run": "2026-12-01T16:30:29.814880+00:00",
+ "last_scan": 1796142629.81488,
+ "last_yellow": 1796142286.952395,
  "prev": {
   "008066": [
    -25.688456,
@@ -39436,96 +39436,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/PSEHM",
-   "hex": "e12345",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>S108</b> - PSEHM (LV-RME) over Brazil. Seen 67x in 1,562,740 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/OUROS1",
-   "hex": "e49938",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>TUCA</b> - OUROS1 (FAB1333) over Brazil. Seen 215x in 1,562,756 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AZO7007",
-   "hex": "155c30",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>SU95</b> - AZO7007 (RA-89136) over Russia. Seen 231x in 1,562,884 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SDM6545",
-   "hex": "155be9",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>SU95</b> - SDM6545 (RA-89065) over Russia. Seen 232x in 1,562,890 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SUM9621",
-   "hex": "152a4a",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>IL76</b> - SUM9621 (RA-76362) over Russia. Seen 81x in 1,562,896 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/30533",
-   "hex": "14f11c",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A148</b> - 30533 (RA-61724) over Russia. Seen 115x in 1,562,897 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/DRAGO51",
-   "hex": "ae4e6e",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>V22</b> - DRAGO51 (168280) over US Northeast. Seen 390x in 1,563,144 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/NRL490",
-   "hex": "c05dfb",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>DHC7</b> - NRL490 (C-GJPI) over US Northeast. Seen 1x in 1,563,292 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UPS237",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UPS237</b> PHL-EMA-CGN (B763)\n    foreign-to-foreign: EMA (GB) \u2192 CGN (DE)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/HAGAR70",
-   "hex": "ae055e",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>C5M</b> - HAGAR70 (85-0001) over US Northeast. Seen 204x in 1,563,576 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AMF1936",
-   "hex": "a520a2",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>BE99</b> - AMF1936 (N4299A) over US West. Seen 302x in 1,563,926 observations"
-  }
- ],
+ "queue": [],
  "routes": {
   "AIC185": null,
   "ANA843": null,
@@ -76340,7 +76251,7 @@
   "YANKE41": null,
   "YUBTC": null
  },
- "run": 26505,
+ "run": 26507,
  "seen": {
   "ff:CPA2082": 1796135214.081853,
   "ff:FDX5153": 1796133217.412341,
@@ -76429,7 +76340,7 @@
  "stats": {
   "diversions": 0,
   "emergencies": 3,
-  "finds": 66
+  "finds": 77
  },
  "type_counts": {
   "A109": 1442,
