@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1796332437.79304,
  "last_green": 1796317112.982036,
- "last_run": "2026-12-03T21:50:52.844567+00:00",
- "last_scan": 1796334652.844567,
- "last_yellow": 1796331952.934692,
+ "last_run": "2026-12-03T22:02:42.511198+00:00",
+ "last_scan": 1796335362.511198,
+ "last_yellow": 1796335362.511198,
  "prev": {
   "00b1fb": [
    -23.455997,
@@ -36056,40 +36056,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/YAK2TW",
-   "hex": "a57b48",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>YK52</b> - YAK2TW (N452TW) over US Northeast. Seen 49x in 1,577,275 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/NJM927",
-   "hex": "acd866",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>G150</b> - NJM927 (N927CJ) over US Northeast. Seen 244x in 1,577,483 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/DAGGR33",
-   "hex": "ae6e80",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>D328</b> - DAGGR33 (11-3013) over US Northeast. Seen 45x in 1,577,902 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/C2309",
-   "hex": "ae2707",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>CN35</b> - C2309 (2309) over US Northeast. Seen 183x in 1,577,959 observations"
-  }
- ],
+ "queue": [],
  "routes": {
   "AAL1431": null,
   "AAL1510": null,
@@ -72700,7 +72667,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 26738,
+ "run": 26739,
  "seen": {
   "div:UAL2051": 1796326007.885738,
   "div:UAL2150": 1796326007.885738,
@@ -72772,7 +72739,7 @@
  "stats": {
   "diversions": 3,
   "emergencies": 2,
-  "finds": 55
+  "finds": 59
  },
  "type_counts": {
   "A109": 1458,
