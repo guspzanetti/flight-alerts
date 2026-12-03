@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1796325206.996524,
  "last_green": 1796317112.982036,
- "last_run": "2026-12-03T19:48:42.888988+00:00",
- "last_scan": 1796327074.693248,
- "last_yellow": 1796324207.621858,
+ "last_run": "2026-12-03T20:10:38.507550+00:00",
+ "last_scan": 1796328638.50755,
+ "last_yellow": 1796328638.50755,
  "prev": {
   "00b1fb": [
    -23.455997,
@@ -34186,104 +34186,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/IRM077",
-   "hex": "7335b5",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A346</b> - IRM077 (EP-MMU) over India. Seen 171x in 1,575,140 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/OME12",
-   "hex": "a21ce0",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>DC10</b> - OME12 (N235UL) over US West. Seen 3x in 1,575,205 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/THNDR12",
-   "hex": "ae4b75",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>H53S</b> - THNDR12 (162523) over US West. Seen 185x in 1,575,411 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/QFA2",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>QFA2</b> LHR-SIN-SYD (A388)\n    foreign-to-foreign: LHR (GB) \u2192 SIN (SG)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SAFE03",
-   "hex": "e49d96",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>MC01</b> - SAFE03 (PS-SFH) over Brazil. Seen 214x in 1,575,796 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/PVV8989",
-   "hex": "504e48",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B742</b> - PVV8989 (ER-BAT) over Gulf. Seen 144x in 1,576,567 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAE3HJ",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAE3HJ</b> DXB-SYD-CHC (A388)\n    foreign-to-foreign: SYD (AU) \u2192 CHC (NZ)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UYV",
-   "hex": "7c68b5",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AEST</b> - UYV (VH-UYV) over Australia. Seen 188x in 1,576,596 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/FIN146",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>FIN146</b> MEL-BKK-HEL (A359)\n    foreign-to-foreign: MEL (AU) \u2192 BKK (TH)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UPS237",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UPS237</b> PHL-EMA-CGN (B763)\n    foreign-to-foreign: EMA (GB) \u2192 CGN (DE)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/REV903",
-   "hex": "407117",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>F406</b> - REV903 (G-RVLX) over W Europe. Seen 239x in 1,576,814 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AEH111",
-   "hex": "4b008f",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AT72</b> - AEH111 (HB-AFN) over W Europe. Seen 223x in 1,577,036 observations"
-  }
- ],
+ "queue": [],
  "routes": {
   "AIC301": null,
   "BAW347N": null,
@@ -71019,7 +70922,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 26728,
+ "run": 26729,
  "seen": {
   "div:UAL2051": 1796326007.885738,
   "div:UAL2150": 1796326007.885738,
@@ -71085,7 +70988,7 @@
  "stats": {
   "diversions": 3,
   "emergencies": 2,
-  "finds": 41
+  "finds": 53
  },
  "type_counts": {
   "A109": 1456,
