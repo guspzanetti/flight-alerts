@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1796439860.731935,
  "last_green": 1796422557.410637,
- "last_run": "2026-12-05T01:37:20.106877+00:00",
- "last_scan": 1796434640.106877,
- "last_yellow": 1796433395.999873,
+ "last_run": "2026-12-05T03:58:46.643630+00:00",
+ "last_scan": 1796443126.64363,
+ "last_yellow": 1796443126.64363,
  "prev": {
   "01024f": [
    26.08786,
@@ -26166,88 +26166,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/AHF8EB",
-   "hex": "ada931",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>SW3</b> - AHF8EB (N98EB) over US West. Seen 53x in 1,590,997 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/00000000",
-   "hex": "0d0665",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>CVLT</b> - 00000000 (XA-UPL) over US West. Seen 9x in 1,591,133 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/OME71",
-   "hex": "a96fb1",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B703</b> - OME71 (N707MQ) over US West. Seen 38x in 1,591,148 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/33.23,-116.91/11",
-   "hex": "adfdf9",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B742</b> -  (92-9000) over US West. Seen 147x in 1,591,191 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AZO6288",
-   "hex": "155c30",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>SU95</b> - AZO6288 (RA-89136) over Gulf. Seen 241x in 1,591,396 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/FDX6074",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>FDX6074</b> CAN-KIX (B763)\n    foreign-to-foreign: CAN (CN) \u2192 KIX (JP)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/@@@@@@@@",
-   "hex": "851d2c",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>D228</b> - @@@@@@@@ (JA34CA) over Japan. Seen 334x in 1,591,585 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/PPC",
-   "hex": "7c4e0e",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>PA25</b> - PPC (VH-PPC) over Australia. Seen 60x in 1,591,684 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/MCR",
-   "hex": "7c3d19",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>PTS2</b> - MCR (VH-MCR) over Australia. Seen 89x in 1,591,715 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AVZ",
-   "hex": "7c030d",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>C195</b> - AVZ (VH-AVZ) over Australia. Seen 15x in 1,591,734 observations"
-  }
- ],
+ "queue": [],
  "routes": {
   "AAR111": null,
   "AAR222": null,
@@ -63017,7 +62936,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 26993,
+ "run": 26994,
  "seen": {
   "div:TAY2ST": 1796426086.901667,
   "div:UAL1133": 1796431377.674169,
@@ -63129,7 +63048,7 @@
  "stats": {
   "diversions": 12,
   "emergencies": 2,
-  "finds": 79
+  "finds": 89
  },
  "type_counts": {
   "A109": 1465,
