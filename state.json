@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1796501971.937953,
  "last_green": 1796422557.410637,
- "last_run": "2026-12-05T20:18:26.779212+00:00",
- "last_scan": 1796501906.779212,
- "last_yellow": 1796498908.465226,
+ "last_run": "2026-12-05T20:55:17.393143+00:00",
+ "last_scan": 1796504117.393143,
+ "last_yellow": 1796503805.499007,
  "prev": {
   "004013": [
    -25.711043,
@@ -33956,192 +33956,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/BAW15",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>BAW15</b> LHR-SIN-SYD (B77W)\n    foreign-to-foreign: SIN (SG) \u2192 SYD (AU)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/QFA2",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>QFA2</b> LHR-SIN-SYD (A388)\n    foreign-to-foreign: LHR (GB) \u2192 SIN (SG)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/MWD",
-   "hex": "7c3fdb",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>EXPR</b> - MWD (VH-MWD) over Australia. Seen 1x in 1,598,946 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/QCL8772",
-   "hex": "e90f01",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B722</b> - QCL8772 (CX-CLC) over Brazil. Seen 65x in 1,598,963 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/FAB1341",
-   "hex": "e49948",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>TUCA</b> - FAB1341 (FAB1341) over Brazil. Seen 237x in 1,599,002 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/FIN146",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>FIN146</b> MEL-BKK-HEL (A359)\n    foreign-to-foreign: MEL (AU) \u2192 BKK (TH)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AFR91PA",
-   "hex": "3950ce",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A318</b> - AFR91PA (F-GUGO) over W Europe. Seen 274x in 1,599,226 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AFR37HT",
-   "hex": "3950cc",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A318</b> - AFR37HT (F-GUGM) over W Europe. Seen 275x in 1,599,249 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/FDX169",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>FDX169</b> MEM-IND-ANC-NRT-TPE-HKG (B763)\n    foreign-to-foreign: NRT (JP) \u2192 TPE (TW); TPE (TW) \u2192 HKG (HK)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAL152",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAL152</b> LAX-HKG-SGN (B789)\n    foreign-to-foreign: HKG (HK) \u2192 SGN (VN)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAV13",
-   "hex": "a713b4",
-   "icon": "\ud83d\udef8",
-   "kind": "UAV",
-   "photo": true,
-   "text": "<b>UAV13</b> - unmanned aircraft at 9,300 ft over US West"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/CFRT71",
-   "hex": "a52add",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>S2P</b> - CFRT71 (N432DF) over US West. Seen 27x in 1,599,812 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/VFR",
-   "hex": "a05070",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>ST75</b> - VFR (N1193N) over US West. Seen 105x in 1,599,877 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/OME71",
-   "hex": "a96fb1",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B703</b> - OME71 (N707MQ) over US West. Seen 39x in 1,599,887 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/DAWG1",
-   "hex": "ae60ef",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>T34T</b> - DAWG1 (160937) over US West. Seen 33x in 1,599,915 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAE248",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAE248</b> EZE-GIG-DXB (B77W)\n    foreign-to-foreign: EZE (AR) \u2192 GIG (BR)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SAS7528",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>SAS7528</b> LPA-SVG (A20N)\n    foreign-to-foreign: LPA (ES) \u2192 SVG (NO)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SAS4670",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>SAS4670</b> TFS-OSL (A20N)\n    foreign-to-foreign: TFS (ES) \u2192 OSL (NO)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/QTR8169",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>QTR8169</b> IAH-LGG-DOH (B77L)\n    foreign-to-foreign: IAH (US) \u2192 LGG (BE)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/KLJ7583",
-   "hex": "503cb9",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B735</b> - KLJ7583 (LY-JMS) over W Europe. Seen 339x in 1,600,538 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/THY6017",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>THY6017</b> SGN-KHI-IST (B77L)\n    foreign-to-foreign: SGN (VN) \u2192 KHI (PK)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/GTI859",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>GTI859</b> ORD-ICN-HAN-EHU (B748)\n    foreign-to-foreign: ICN (KR) \u2192 HAN (VN); HAN (VN) \u2192 EHU (CN)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAE3HJ",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAE3HJ</b> DXB-SYD-CHC (A388)\n    foreign-to-foreign: SYD (AU) \u2192 CHC (NZ)"
-  }
- ],
+ "queue": [],
  "routes": {
   "AIC358": {
    "airline": "AIC",
@@ -70934,7 +70749,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 27190,
+ "run": 27192,
  "seen": {
   "div:UAL2150": 1796498908.465226,
   "div:UAL2245": 1796498908.465226,
@@ -70995,7 +70810,7 @@
  "stats": {
   "diversions": 18,
   "emergencies": 3,
-  "finds": 150
+  "finds": 173
  },
  "type_counts": {
   "A109": 1470,
