@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1796634297.43488,
  "last_green": 1796601626.449927,
- "last_run": "2026-12-07T07:18:43.830644+00:00",
- "last_scan": 1796627854.439583,
- "last_yellow": 1796625066.790625,
+ "last_run": "2026-12-07T09:17:10.649553+00:00",
+ "last_scan": 1796635030.649553,
+ "last_yellow": 1796635030.649553,
  "prev": {
   "008df3": [
    -26.185135,
@@ -28571,112 +28571,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/QFA255",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>QFA255</b> SYD-SIN-CDG (B789)\n    foreign-to-foreign: SIN (SG) \u2192 CDG (FR)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/QFA1",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>QFA1</b> SYD-SIN-LHR (A388)\n    foreign-to-foreign: SIN (SG) \u2192 LHR (GB)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/PE558",
-   "hex": "7c4487",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>JS32</b> - PE558 (VH-NTL) over Australia. Seen 352x in 1,622,333 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/JAKE27",
-   "hex": "ae01d5",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>R135</b> - JAKE27 (64-14849) over W Europe. Seen 58x in 1,622,606 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/RRR7207",
-   "hex": "43c39d",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>R135</b> - RRR7207 (ZZ666) over W Europe. Seen 59x in 1,622,698 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SVA856",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>SVA856</b> JED-SIN-DPS (B78X)\n    foreign-to-foreign: SIN (SG) \u2192 DPS (ID)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/GZP261",
-   "hex": "155bc7",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>SU95</b> - GZP261 (RA-89031) over Russia. Seen 247x in 1,623,079 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAE3HJ",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAE3HJ</b> DXB-SYD-CHC (A388)\n    foreign-to-foreign: SYD (AU) \u2192 CHC (NZ)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SID9109",
-   "hex": "e493f3",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B735</b> - SID9109 (PR-SDH) over Brazil. Seen 342x in 1,623,352 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/THY215",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>THY215</b> IST-GRU-SCL (A359)\n    foreign-to-foreign: GRU (BR) \u2192 SCL (CL)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/RCH1803",
-   "hex": "ae055e",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>C5M</b> - RCH1803 (85-0001) over W Europe. Seen 213x in 1,623,447 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/REV2140",
-   "hex": "407118",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>F406</b> - REV2140 (G-RVLY) over W Europe. Seen 252x in 1,623,458 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SHT13Z",
-   "hex": "c0532c",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>DH8C</b> - SHT13Z (C-GFMX) over W Europe. Seen 198x in 1,623,681 observations"
-  }
- ],
+ "queue": [],
  "routes": {
   "AAL86": {
    "airline": "AAL",
@@ -65299,7 +65194,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 27649,
+ "run": 27650,
  "seen": {
   "div:QTR78T": 1796624744.32828,
   "div:UAL8133": 1796614974.836423,
@@ -65354,7 +65249,7 @@
  "stats": {
   "diversions": 4,
   "emergencies": 0,
-  "finds": 55
+  "finds": 68
  },
  "type_counts": {
   "A109": 1486,
