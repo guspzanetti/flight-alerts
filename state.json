@@ -1,9 +1,9 @@
 {
- "last_feed_warn": 1796727664.959733,
+ "last_feed_warn": 1796731305.205376,
  "last_green": 1796688052.674328,
- "last_run": "2026-12-08T11:00:01.732923+00:00",
- "last_scan": 1796727538.938571,
- "last_yellow": 1796724652.740666,
+ "last_run": "2026-12-08T12:08:49.906531+00:00",
+ "last_scan": 1796731729.906531,
+ "last_yellow": 1796731729.906531,
  "prev": {
   "008126": [
    -26.268916,
@@ -25151,168 +25151,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/SIA479",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>SIA479</b> CPT-JNB-SIN (A359)\n    foreign-to-foreign: CPT (ZA) \u2192 JNB (ZA)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SHS509",
-   "hex": "600012",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B735</b> - SHS509 (EK-SHC) over Russia. Seen 343x in 1,634,160 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UTA744",
-   "hex": "151d55",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B735</b> - UTA744 (RA-73045) over Russia. Seen 344x in 1,634,161 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/BOX587",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>BOX587</b> SZX-LAX-CVG (B77L)\n    foreign-to-foreign: SZX (CN) \u2192 LAX (US); LAX (US) \u2192 CVG (US)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SCNDL92",
-   "hex": "43c76f",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>LYNX</b> - SCNDL92 (ZZ534) over W Europe. Seen 223x in 1,634,444 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/GKFCN",
-   "hex": "4081a4",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>NNJA</b> - GKFCN (G-KFCW) over W Europe. Seen 137x in 1,634,490 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/LDG54",
-   "hex": "4078f3",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>RF6</b> - LDG54 (G-JEOL) over W Europe. Seen 255x in 1,634,529 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/PDG63",
-   "hex": "400f0a",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AS55</b> - PDG63 (G-NTWK) over W Europe. Seen 343x in 1,634,557 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/OYO3",
-   "hex": "39c913",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>P180</b> - OYO3 (F-HSIT) over W Europe. Seen 324x in 1,634,560 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/NIGHTM11",
-   "hex": "43c739",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>EUFI</b> - NIGHTM11 (ZK311) over W Europe. Seen 249x in 1,634,737 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/HAVOC011",
-   "hex": "43c7a6",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>EUFI</b> - HAVOC011 (ZK429) over W Europe. Seen 250x in 1,634,746 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/HAVOC012",
-   "hex": "43c7a2",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>EUFI</b> - HAVOC012 (ZK425) over W Europe. Seen 251x in 1,634,747 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/NIGHTM12",
-   "hex": "43c70b",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>EUFI</b> - NIGHTM12 (ZK349) over W Europe. Seen 252x in 1,634,794 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/BGA213J",
-   "hex": "395d69",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A337</b> - BGA213J (F-GXLJ) over W Europe. Seen 203x in 1,634,838 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/TWY501",
-   "hex": "adf64f",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>GA8C</b> - TWY501 (N999YY) over W Europe. Seen 145x in 1,635,011 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAL837",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAL837</b> SFO-NRT-KHH (B38M)\n    foreign-to-foreign: NRT (JP) \u2192 KHH (TW)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UPS15D",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UPS15D</b> BOM-CGN (B748)\n    foreign-to-foreign: BOM (IN) \u2192 CGN (DE)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/ZSMGV",
-   "hex": "0083b2",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>PA12</b> - ZSMGV (ZS-BJT) over S Africa. Seen 69x in 1,635,601 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/ZSOFD",
-   "hex": "008239",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>J3</b> - ZSOFD (ZS-AVG) over S Africa. Seen 105x in 1,635,608 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/THY1MG",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>THY1MG</b> IST-JNB-MPM (A359)\n    foreign-to-foreign: JNB (ZA) \u2192 MPM (MZ)"
-  }
- ],
+ "queue": [],
  "routes": {
   "AIC74H": {
    "airline": "AIC",
@@ -61788,7 +61627,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 27854,
+ "run": 27855,
  "seen": {
   "ff:BOX587": 1796725279.613978,
   "ff:CAL5314": 1796721951.408363,
@@ -61863,7 +61702,7 @@
  "stats": {
   "diversions": 5,
   "emergencies": 2,
-  "finds": 107
+  "finds": 127
  },
  "type_counts": {
   "A109": 1512,
