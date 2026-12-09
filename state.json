@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1796819826.474552,
  "last_green": 1796774564.229955,
- "last_run": "2026-12-09T12:38:07.631085+00:00",
- "last_scan": 1796819756.662035,
- "last_yellow": 1796817020.990554,
+ "last_run": "2026-12-09T12:47:19.712208+00:00",
+ "last_scan": 1796820439.712208,
+ "last_yellow": 1796820439.712208,
  "prev": {
   "002000": [
    -20.805266,
@@ -33831,176 +33831,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/GLX9831",
-   "hex": "152c07",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>IL76</b> - GLX9831 (RA-76807) over Gulf. Seen 89x in 1,658,499 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/TALON92",
-   "hex": "43c6e5",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>LYNX</b> - TALON92 (ZZ381) over W Europe. Seen 225x in 1,658,707 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/KLM751",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>KLM751</b> AMS-UIO-GYE-AMS (B789)\n    foreign-to-foreign: UIO (EC) \u2192 GYE (EC)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/OYO2",
-   "hex": "39c5c6",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>P180</b> - OYO2 (F-HROG) over W Europe. Seen 326x in 1,659,073 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/CLG1932",
-   "hex": "393f0d",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AT45</b> - CLG1932 (F-GPYN) over W Europe. Seen 244x in 1,659,077 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AFR95MP",
-   "hex": "3950cd",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A318</b> - AFR95MP (F-GUGN) over W Europe. Seen 288x in 1,659,107 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/RAX957",
-   "hex": "a902ae",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>FA20</b> - RAX957 (N68UP) over US Northeast. Seen 272x in 1,659,367 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UPS232",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UPS232</b> CGN-EMA-PHL (B763)\n    foreign-to-foreign: CGN (DE) \u2192 EMA (GB)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AMF1546",
-   "hex": "a1806a",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>BE99</b> - AMF1546 (N196WA) over US Northeast. Seen 322x in 1,659,762 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/RSD957",
-   "hex": "155bcf",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>SU95</b> - RSD957 (RA-89039) over Russia. Seen 250x in 1,659,915 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/PVV7446",
-   "hex": "504e7c",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B742</b> - PVV7446 (ER-BAQ) over Gulf. Seen 152x in 1,659,996 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/FRG1364",
-   "hex": "ac670d",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>BE99</b> - FRG1364 (N899CZ) over US Northeast. Seen 323x in 1,660,170 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/GRYDR29",
-   "hex": "a076bf",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>UH1</b> - GRYDR29 (N129SP) over US Northeast. Seen 246x in 1,660,237 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/FRG1366",
-   "hex": "aad9be",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>BE99</b> - FRG1366 (N799CZ) over US Northeast. Seen 324x in 1,660,336 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/PWC328",
-   "hex": "c04b8d",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>J328</b> - PWC328 (C-GCPW) over US Northeast. Seen 108x in 1,660,606 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AMF1562",
-   "hex": "add660",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>BE99</b> - AMF1562 (N991AF) over US Northeast. Seen 325x in 1,660,612 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AMF1558",
-   "hex": "a16410",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>BE99</b> - AMF1558 (N189WA) over US Northeast. Seen 326x in 1,660,615 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AMF1544",
-   "hex": "a1718e",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>BE99</b> - AMF1544 (N192WA) over US Northeast. Seen 327x in 1,660,679 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AMF1074",
-   "hex": "a1f3b5",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>BE99</b> - AMF1074 (N225BH) over US Northeast. Seen 328x in 1,660,683 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/VAMPYR04",
-   "hex": "abc123",
-   "icon": "\ud83d\udef8",
-   "kind": "UAV",
-   "photo": true,
-   "text": "<b>VAMPYR04</b> - unmanned aircraft at 13,800 ft over US West"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/DESERT8",
-   "hex": "ae4cfc",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>C27J</b> - DESERT8 (10-27028) over US West. Seen 158x in 1,660,743 observations"
-  }
- ],
+ "queue": [],
  "routes": {
   "AAL1002": null,
   "AAL1235": {
@@ -70102,7 +69933,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 28310,
+ "run": 28311,
  "seen": {
   "div:FDX1988": 1796812461.485323,
   "div:UAL2175": 1796815702.631316,
@@ -70225,7 +70056,7 @@
  "stats": {
   "diversions": 7,
   "emergencies": 7,
-  "finds": 140
+  "finds": 161
  },
  "type_counts": {
   "A109": 1544,
