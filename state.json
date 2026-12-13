@@ -1,10 +1,15 @@
 {
  "last_feed_warn": 1797129907.280863,
  "last_green": 1797060011.691015,
- "last_run": "2026-12-13T02:23:46.825426+00:00",
- "last_scan": 1797128626.825426,
- "last_yellow": 1797126138.065777,
+ "last_run": "2026-12-13T03:13:29.672664+00:00",
+ "last_scan": 1797131609.672664,
+ "last_yellow": 1797131609.672664,
  "prev": {
+  "00af60": [
+   -26.112946,
+   28.244658,
+   1797131609.672664
+  ],
   "0d0657": [
    18.760345,
    -98.569728,
@@ -749,6 +754,11 @@
    20.442444,
    -96.851496,
    1797128626.825426
+  ],
+  "89617c": [
+   -26.045884,
+   28.847985,
+   1797131609.672664
   ],
   "89909c": [
    35.383658,
@@ -25156,157 +25166,27 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/BMBR799",
-   "hex": "7c0181",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AT8T</b> - BMBR799 (VH-AKZ) over Australia. Seen 26x in 1,740,387 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/BMBR288",
-   "hex": "7c7483",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AT8T</b> - BMBR288 (VH-XAT) over Australia. Seen 27x in 1,740,388 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UJU",
-   "hex": "7c6698",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AC50</b> - UJU (VH-UJU) over Australia. Seen 77x in 1,740,389 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/LR257",
-   "hex": "7c6ae9",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>C441</b> - LR257 (VH-VEJ) over Australia. Seen 372x in 1,740,438 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/LME",
-   "hex": "7c3964",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>TB20</b> - LME (VH-LME) over Australia. Seen 313x in 1,740,440 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/VTM147",
-   "hex": "0d0724",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>DC93</b> - VTM147 (XA-UQT) over Mexico. Seen 64x in 1,740,500 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/VET824",
-   "hex": "ab3fbd",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AS55</b> - VET824 (N824AF) over US West. Seen 367x in 1,741,022 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/KLM809",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>KLM809</b> AMS-KUL-CGK (B789)\n    foreign-to-foreign: KUL (MY) \u2192 CGK (ID)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/FDX5220",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>FDX5220</b> CDG-STN-DUB (B763)\n    foreign-to-foreign: CDG (FR) \u2192 STN (GB); STN (GB) \u2192 DUB (IE)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAL150",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAL150</b> KIX-GUM (B38M)\n    foreign-to-foreign: KIX (JP) \u2192 GUM (GU)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UPS64",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UPS64</b> SDF-ANC-ICN-HKG (B744)\n    foreign-to-foreign: ICN (KR) \u2192 HKG (HK)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/TOK502",
-   "hex": "840d6e",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AT46</b> - TOK502 (JA03QQ) over Japan. Seen 239x in 1,741,547 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/MH691",
-   "hex": "863b10",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>EC25</b> - MH691 (JA691A) over Japan. Seen 78x in 1,741,606 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/3H3333MX",
-   "hex": "87c845",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>P1</b> - 3H3333MX (5522) over Japan. Seen 204x in 1,741,614 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/000001",
-   "hex": "87c823",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>P1</b> - 000001 (5508) over Japan. Seen 205x in 1,741,618 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAE256",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAE256</b> MEX-BCN-DXB (B77L)\n    foreign-to-foreign: MEX (MX) \u2192 BCN (ES)"
-  }
- ],
+ "queue": [],
  "routes": {
-  "AAR1135": null,
-  "AIC2106": {
-   "airline": "AIC",
-   "iata": "SIN-BOM",
+  "AFL1256": null,
+  "AFL2139": {
+   "airline": "AFL",
+   "iata": "IST-SVO",
    "legs": [
     {
-     "cc": "SG",
-     "iata": "SIN",
-     "lat": 1.35019,
-     "lon": 103.994003
+     "cc": "TR",
+     "iata": "IST",
+     "lat": 41.263889,
+     "lon": 28.705556
     },
     {
-     "cc": "IN",
-     "iata": "BOM",
-     "lat": 19.088699,
-     "lon": 72.867897
+     "cc": "RU",
+     "iata": "SVO",
+     "lat": 55.972599,
+     "lon": 37.4146
     }
    ]
   },
-  "ANA545": null,
   "ANA643": null,
   "FDX5152": null,
   "GIA089": null,
@@ -25391,6 +25271,7 @@
   "MAS497": null,
   "MAS611": null,
   "MAS711": null,
+  "SAA059": null,
   "SIA108": null,
   "SIA134": null,
   "SIA178": null,
@@ -61455,7 +61336,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 29612,
+ "run": 29613,
  "seen": {
   "div:UAL2765": 1797128626.825426,
   "div:UAL507": 1797127211.567175,
@@ -61481,7 +61362,7 @@
  "stats": {
   "diversions": 7,
   "emergencies": 0,
-  "finds": 93
+  "finds": 109
  },
  "type_counts": {
   "A109": 1646,
@@ -61501,7 +61382,7 @@
   "A310": 143,
   "A318": 299,
   "A319": 35626,
-  "A320": 106510,
+  "A320": 106513,
   "A321": 58402,
   "A332": 8607,
   "A333": 18294,
@@ -61609,7 +61490,7 @@
   "B772": 14867,
   "B773": 905,
   "B77L": 16759,
-  "B77W": 37552,
+  "B77W": 37553,
   "B788": 18769,
   "B789": 36243,
   "B78X": 9264,
