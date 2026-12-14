@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1797209278.191854,
  "last_green": 1797146508.95834,
- "last_run": "2026-12-14T01:06:14.628997+00:00",
- "last_scan": 1797210114.818282,
- "last_yellow": 1797207849.456694,
+ "last_run": "2026-12-14T01:23:38.965122+00:00",
+ "last_scan": 1797211349.798749,
+ "last_yellow": 1797211349.798749,
  "prev": {
   "009425": [
    -26.204348,
@@ -249,6 +249,11 @@
    31.910843,
    -115.307611,
    1797209789.238221
+  ],
+  "15203c": [
+   31.385379,
+   74.612714,
+   1797211349.798749
   ],
   "346456": [
    -23.150665,
@@ -514,6 +519,11 @@
    33.968656,
    -118.072701,
    1797208185.459614
+  ],
+  "4ba9ec": [
+   30.525421,
+   77.006405,
+   1797211349.798749
   ],
   "4ca61e": [
    52.086508,
@@ -1380,6 +1390,16 @@
    102.7771,
    1797209150.972702
   ],
+  "80057d": [
+   28.557449,
+   81.755606,
+   1797211349.798749
+  ],
+  "800c87": [
+   28.667473,
+   76.826262,
+   1797211349.798749
+  ],
   "800db0": [
    27.151886,
    76.758935,
@@ -2094,6 +2114,11 @@
    2.884609,
    101.759965,
    1797209150.972702
+  ],
+  "8966a8": [
+   28.21843,
+   75.496304,
+   1797211349.798749
   ],
   "89905b": [
    37.384598,
@@ -29066,71 +29091,62 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/SHADY05",
-   "hex": "a5121c",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>C212</b> - SHADY05 (N426CA) over US West. Seen 178x in 1,769,635 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/BLKT01",
-   "hex": "7cfa97",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>P8</b> - BLKT01 (A47-013) over Australia. Seen 177x in 1,770,094 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/JL2323",
-   "hex": "8413fa",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AT46</b> - JL2323 (JA05JC) over Japan. Seen 249x in 1,770,385 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAE34E",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAE34E</b> DXB-ATH-EWR (B77W)\n    foreign-to-foreign: ATH (GR) \u2192 EWR (US)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/OME10",
-   "hex": "ad9470",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>DC10</b> - OME10 (N974VV) over US West. Seen 9x in 1,771,165 observations"
-  }
- ],
+ "queue": [],
  "routes": {
-  "AAR1085": null,
-  "ANA17": null,
-  "ANA245": null,
-  "ANA281": {
-   "airline": "ANA",
-   "iata": "HND-TKS",
+  "AFL282": {
+   "airline": "AFL",
+   "iata": "FCO-SVO",
    "legs": [
     {
-     "cc": "JP",
-     "iata": "HND",
-     "lat": 35.552299,
-     "lon": 139.779999
+     "cc": "IT",
+     "iata": "FCO",
+     "lat": 41.804501,
+     "lon": 12.2508
     },
     {
-     "cc": "JP",
-     "iata": "TKS",
-     "lat": 34.132801,
-     "lon": 134.606995
+     "cc": "RU",
+     "iata": "SVO",
+     "lat": 55.972599,
+     "lon": 37.4146
     }
    ]
   },
-  "ANA460": null,
+  "AIC224": {
+   "airline": "AIC",
+   "iata": "KTM-DEL",
+   "legs": [
+    {
+     "cc": "NP",
+     "iata": "KTM",
+     "lat": 27.6966,
+     "lon": 85.3591
+    },
+    {
+     "cc": "IN",
+     "iata": "DEL",
+     "lat": 28.5665,
+     "lon": 77.103104
+    }
+   ]
+  },
+  "AIC3427": {
+   "airline": "AIC",
+   "iata": "DEL-SXR",
+   "legs": [
+    {
+     "cc": "IN",
+     "iata": "DEL",
+     "lat": 28.5665,
+     "lon": 77.103104
+    },
+    {
+     "cc": "IN",
+     "iata": "SXR",
+     "lat": 33.987099,
+     "lon": 74.7742
+    }
+   ]
+  },
   "ANA8539": null,
   "ANA859": null,
   "ANA96": null,
@@ -29140,6 +29156,24 @@
   "CPA509": null,
   "CPA563": null,
   "CPA567": null,
+  "ETD212": {
+   "airline": "ETD",
+   "iata": "AUH-DEL",
+   "legs": [
+    {
+     "cc": "AE",
+     "iata": "AUH",
+     "lat": 24.433001,
+     "lon": 54.6511
+    },
+    {
+     "cc": "IN",
+     "iata": "DEL",
+     "lat": 28.5665,
+     "lon": 77.103104
+    }
+   ]
+  },
   "EVA158": null,
   "FDX5236": {
    "airline": "FDX",
@@ -29161,6 +29195,36 @@
   },
   "HVN337": null,
   "HVN349": null,
+  "IGO6552": {
+   "airline": "IGO",
+   "iata": "AJL-GAU-LKO-IXC",
+   "legs": [
+    {
+     "cc": "IN",
+     "iata": "AJL",
+     "lat": 23.746599,
+     "lon": 92.802803
+    },
+    {
+     "cc": "IN",
+     "iata": "GAU",
+     "lat": 26.1061,
+     "lon": 91.585899
+    },
+    {
+     "cc": "IN",
+     "iata": "LKO",
+     "lat": 26.760599,
+     "lon": 80.889297
+    },
+    {
+     "cc": "IN",
+     "iata": "IXC",
+     "lat": 30.6735,
+     "lon": 76.788498
+    }
+   ]
+  },
   "JAL110": {
    "airline": "JAL",
    "iata": "ITM-HND",
@@ -65266,7 +65330,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 30129,
+ "run": 30131,
  "seen": {
   "div:BOX611": 1797197449.05287,
   "div:GLO9118": 1797202074.103361,
@@ -65409,7 +65473,7 @@
  "stats": {
   "diversions": 22,
   "emergencies": 7,
-  "finds": 110
+  "finds": 115
  },
  "type_counts": {
   "A109": 1657,
@@ -65421,18 +65485,18 @@
   "A169": 731,
   "A189": 343,
   "A19N": 40,
-  "A20N": 78105,
+  "A20N": 78107,
   "A210": 638,
-  "A21N": 97162,
+  "A21N": 97163,
   "A306": 2180,
   "A30B": 154,
   "A310": 144,
   "A318": 305,
   "A319": 36199,
-  "A320": 108279,
+  "A320": 108280,
   "A321": 59526,
   "A332": 8778,
-  "A333": 18665,
+  "A333": 18667,
   "A337": 223,
   "A338": 165,
   "A339": 7953,
