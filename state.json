@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1797331286.680886,
- "last_green": 1797238229.807514,
- "last_run": "2026-12-15T08:39:42.466206+00:00",
- "last_scan": 1797323795.691089,
- "last_yellow": 1797322236.261321,
+ "last_green": 1797332016.498141,
+ "last_run": "2026-12-15T10:53:36.498141+00:00",
+ "last_scan": 1797332016.498141,
+ "last_yellow": 1797332016.498141,
  "prev": {
   "008378": [
    -25.63028,
@@ -28521,88 +28521,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/0N5519",
-   "hex": "87c842",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>P1</b> - 0N5519 (5519) over Japan. Seen 212x in 1,789,423 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UPS67",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UPS67</b> SGN-HKG-ICN-ANC-SDF (B744)\n    foreign-to-foreign: SGN (VN) \u2192 HKG (HK); HKG (HK) \u2192 ICN (KR)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/TOK405",
-   "hex": "840d6e",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AT46</b> - TOK405 (JA03QQ) over Japan. Seen 251x in 1,789,502 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/THY1MG",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>THY1MG</b> IST-JNB-MPM (A359)\n    foreign-to-foreign: JNB (ZA) \u2192 MPM (MZ)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/HKS76",
-   "hex": "407f56",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>EC75</b> - HKS76 (G-EMEH) over W Europe. Seen 276x in 1,790,137 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/BGA113J",
-   "hex": "395d69",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A337</b> - BGA113J (F-GXLJ) over W Europe. Seen 234x in 1,790,182 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/CLG1932",
-   "hex": "393f0d",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AT45</b> - CLG1932 (F-GPYN) over W Europe. Seen 271x in 1,790,194 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/APACHE1",
-   "hex": "480888",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>H64</b> - APACHE1 (Q-39) over W Europe. Seen 442x in 1,790,327 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/APACHE4",
-   "hex": "48088e",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>H64</b> - APACHE4 (Q-45) over W Europe. Seen 443x in 1,790,330 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/JUS258",
-   "hex": "ab6cc0",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>MD88</b> - JUS258 (N835US) over US Northeast. Seen 33x in 1,790,375 observations"
-  }
- ],
+ "queue": [],
  "routes": {
   "AAL174": null,
   "AAL732": null,
@@ -64659,7 +64578,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 30507,
+ "run": 30508,
  "seen": {
   "ff:THY1MG": 1797322864.747396,
   "ff:UAE214": 1797320058.111836,
@@ -64707,9 +64626,9 @@
   "uav:a98ace": 1797319436.257469
  },
  "stats": {
-  "diversions": 10,
-  "emergencies": 4,
-  "finds": 163
+  "diversions": 0,
+  "emergencies": 0,
+  "finds": 0
  },
  "type_counts": {
   "A109": 1708,
