@@ -1,9 +1,9 @@
 {
- "last_feed_warn": 1797446196.839889,
+ "last_feed_warn": 1797449817.001879,
  "last_green": 1797435823.673733,
- "last_run": "2026-12-16T19:23:56.204666+00:00",
- "last_scan": 1797448835.416196,
- "last_yellow": 1797445904.153498,
+ "last_run": "2026-12-16T19:31:04.002689+00:00",
+ "last_scan": 1797449464.002689,
+ "last_yellow": 1797449464.002689,
  "prev": {
   "010283": [
    40.902054,
@@ -28926,64 +28926,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/N767TC",
-   "hex": "a6d86a",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>ST30</b> - N767TC (N540FA) over US West. Seen 2x in 1,803,183 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/RDHWK17",
-   "hex": "ae6d74",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>BT7</b> - RDHWK17 (21-7001) over US West. Seen 2x in 1,803,189 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/34.83,-119.81/11",
-   "hex": "ae4eb9",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>P8</b> - 168435 (168435) over US West. Seen 184x in 1,803,210 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AAL2651",
-   "hex": "ad5837",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>PA27</b> - AAL2651 (N959XV) over US West. Seen 121x in 1,803,237 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SNIPR08",
-   "hex": "ae61de",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>F5</b> - SNIPR08 (761576) over US West. Seen 244x in 1,803,381 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SNIPR40",
-   "hex": "ae61c4",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>F5</b> - SNIPR40 (761536) over US West. Seen 245x in 1,803,425 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAV15",
-   "hex": "a67950",
-   "icon": "\ud83d\udef8",
-   "kind": "UAV",
-   "photo": true,
-   "text": "<b>UAV15</b> - unmanned aircraft at 8,700 ft over US West"
-  }
- ],
+ "queue": [],
  "routes": {
   "AAL1592": null,
   "AAL1772": null,
@@ -64972,7 +64915,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 30710,
+ "run": 30711,
  "seen": {
   "div:THY9DR": 1797437895.765035,
   "div:UAL2150": 1797448835.416196,
@@ -65060,7 +65003,7 @@
  "stats": {
   "diversions": 6,
   "emergencies": 3,
-  "finds": 60
+  "finds": 67
  },
  "type_counts": {
   "A109": 1718,
