@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1797401549.606814,
  "last_green": 1797332016.498141,
- "last_run": "2026-12-16T06:30:45.060863+00:00",
- "last_scan": 1797402521.612951,
- "last_yellow": 1797399279.313218,
+ "last_run": "2026-12-16T06:52:05.976773+00:00",
+ "last_scan": 1797403925.976773,
+ "last_yellow": 1797403925.976773,
  "prev": {
   "000001": [
    -25.987802,
@@ -37691,72 +37691,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/ZSOFG",
-   "hex": "008ec0",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>PA25</b> - ZSOFG (ZS-FOP) over S Africa. Seen 64x in 1,792,892 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UTA376",
-   "hex": "151d58",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B735</b> - UTA376 (RA-73048) over Russia. Seen 389x in 1,792,907 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/ANE1326",
-   "hex": "348402",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>CRJX</b> - ANE1326 (EC-LOX) over W Europe. Seen 323x in 1,793,487 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/PE315",
-   "hex": "7c005d",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>JS32</b> - PE315 (VH-ACV) over Australia. Seen 397x in 1,793,986 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SDM6886",
-   "hex": "155c12",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>SU95</b> - SDM6886 (RA-89106) over Russia. Seen 267x in 1,794,012 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/30534",
-   "hex": "14f123",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A148</b> - 30534 (RA-61731) over Russia. Seen 136x in 1,794,024 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UTA356",
-   "hex": "151d52",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B735</b> - UTA356 (RA-73042) over Russia. Seen 391x in 1,794,025 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/TUP6456",
-   "hex": "14fa34",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>T204</b> - TUP6456 (RA-64052) over Russia. Seen 101x in 1,794,027 observations"
-  }
- ],
+ "queue": [],
  "routes": {
   "AFL1246": null,
   "AFL1400": null,
@@ -73779,7 +73714,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 30605,
+ "run": 30606,
  "seen": {
   "div:UAL526": 1797396766.110102,
   "ff:TAY1DI": 1797397394.443638,
@@ -73823,7 +73758,7 @@
  "stats": {
   "diversions": 1,
   "emergencies": 0,
-  "finds": 29
+  "finds": 37
  },
  "type_counts": {
   "A109": 1709,
