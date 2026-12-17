@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1797540760.551126,
  "last_green": 1797523020.253911,
- "last_run": "2026-12-17T21:16:00.594616+00:00",
- "last_scan": 1797542160.594616,
- "last_yellow": 1797539081.443013,
+ "last_run": "2026-12-17T21:22:23.155843+00:00",
+ "last_scan": 1797542469.842397,
+ "last_yellow": 1797542469.842397,
  "prev": {
   "00b22c": [
    -26.156399,
@@ -32671,160 +32671,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/VOZ629",
-   "hex": "7c6ae9",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>C441</b> - VOZ629 (VH-VEJ) over Australia. Seen 388x in 1,825,660 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/KES",
-   "hex": "7c3342",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>C195</b> - KES (VH-KES) over Australia. Seen 18x in 1,825,679 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SKP11",
-   "hex": "7c6287",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>DH8B</b> - SKP11 (VH-TQX) over Australia. Seen 327x in 1,825,722 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/PE411",
-   "hex": "7c4487",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>JS32</b> - PE411 (VH-NTL) over Australia. Seen 400x in 1,825,737 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/H160",
-   "hex": "e49f9b",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>H160</b> - H160 (PS-PCT) over Brazil. Seen 296x in 1,825,814 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/ACA868",
-   "hex": "c08189",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>BK17</b> - ACA868 (C-GXBK) over W Europe. Seen 180x in 1,825,910 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/TAY2DI",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>TAY2DI</b> EDI-MME-CDG (B738)\n    foreign-to-foreign: EDI (GB) \u2192 MME (GB); MME (GB) \u2192 CDG (FR)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UPS207",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UPS207</b> SDF-STN-CGN (B763)\n    foreign-to-foreign: STN (GB) \u2192 CGN (DE)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAE9935",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAE9935</b> DWC-FRA-NLU (B77L)\n    foreign-to-foreign: FRA (DE) \u2192 NLU (MX)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/ANE15ZW",
-   "hex": "345543",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>CRJX</b> - ANE15ZW (EC-MRI) over W Europe. Seen 333x in 1,826,060 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/JSE218",
-   "hex": "47183b",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>C650</b> - JSE218 (HA-JEP) over W Europe. Seen 379x in 1,826,132 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/HLF9835",
-   "hex": "781b2b",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AURA</b> - HLF9835 (B-125X) over Japan. Seen 58x in 1,826,301 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SDM6097",
-   "hex": "155c0b",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>SU95</b> - SDM6097 (RA-89099) over Russia. Seen 273x in 1,826,340 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/GOON4",
-   "hex": "a38c1e",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>HUNT</b> - GOON4 (N328AX) over US West. Seen 22x in 1,826,348 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/WSN92",
-   "hex": "a3a5cf",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>J328</b> - WSN92 (N334MS) over US West. Seen 126x in 1,826,391 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/5158N",
-   "hex": "a6777f",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>ST75</b> - 5158N (N5158N) over US West. Seen 113x in 1,826,669 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAV17",
-   "hex": "ac7b99",
-   "icon": "\ud83d\udef8",
-   "kind": "UAV",
-   "photo": true,
-   "text": "<b>UAV17</b> - unmanned aircraft at 9,200 ft over US West"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAV17",
-   "hex": "ac7b99",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>Q9</b> - UAV17 (N903PC) over US West. Seen 45x in 1,826,717 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/WLFPK01",
-   "hex": "ae4b34",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>H53S</b> - WLFPK01 (161265) over US West. Seen 242x in 1,826,738 observations"
-  }
- ],
+ "queue": [],
  "routes": {
   "AAL1772": null,
   "AAL2083": null,
@@ -68711,7 +68558,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 30987,
+ "run": 30989,
  "seen": {
   "div:UAL1032": 1797539081.443013,
   "div:UAL2101": 1797536689.665425,
@@ -68801,7 +68648,7 @@
  "stats": {
   "diversions": 9,
   "emergencies": 4,
-  "finds": 52
+  "finds": 71
  },
  "type_counts": {
   "A109": 1754,
