@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1797479664.554326,
  "last_green": 1797435823.673733,
- "last_run": "2026-12-17T04:05:20.133745+00:00",
- "last_scan": 1797480051.17572,
- "last_yellow": 1797476965.882052,
+ "last_run": "2026-12-17T04:21:19.822939+00:00",
+ "last_scan": 1797481279.822939,
+ "last_yellow": 1797481279.822939,
  "prev": {
   "01023b": [
    25.409887,
@@ -29006,56 +29006,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/GTI4316",
-   "hex": "aa90a0",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>BLCF</b> - GTI4316 (N780BA) over Japan. Seen 57x in 1,809,779 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SSZ",
-   "hex": "7c5dc1",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>C650</b> - SSZ (VH-SSZ) over Australia. Seen 374x in 1,809,863 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/TAY1DI",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>TAY1DI</b> CDG-MME-EDI (B738)\n    foreign-to-foreign: CDG (FR) \u2192 MME (GB); MME (GB) \u2192 EDI (GB)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UPS248",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UPS248</b> CGN-DUB-SNN (B763)\n    foreign-to-foreign: CGN (DE) \u2192 DUB (IE); DUB (IE) \u2192 SNN (IE)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/9MITJ",
-   "hex": "750497",
-   "icon": "\ud83c\udf00",
-   "kind": "SHAPE",
-   "photo": true,
-   "text": "<b>9MITJ</b> (P28A, 9M-ITJ) - low-level orbit\n    2.2 nm of an expected 13 (17%) at 1,525 ft over SE Asia"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/9MITL",
-   "hex": "750499",
-   "icon": "\ud83c\udf00",
-   "kind": "SHAPE",
-   "photo": true,
-   "text": "<b>9MITL</b> (P28A, 9M-ITL) - low-level orbit\n    1.7 nm of an expected 16 (11%) at 1,650 ft over SE Asia"
-  }
- ],
+ "queue": [],
  "routes": {
   "CPA723": null,
   "CSN353": null,
@@ -64976,7 +64927,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 30810,
+ "run": 30811,
  "seen": {
   "div:UAL1084": 1797471137.334791,
   "div:UAL1336": 1797475893.84074,
@@ -65031,7 +64982,7 @@
  "stats": {
   "diversions": 12,
   "emergencies": 6,
-  "finds": 103
+  "finds": 109
  },
  "type_counts": {
   "A109": 1718,
