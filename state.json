@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1797631880.248868,
  "last_green": 1797609443.8631,
- "last_run": "2026-12-18T22:09:56.765298+00:00",
- "last_scan": 1797631796.765298,
- "last_yellow": 1797629105.273504,
+ "last_run": "2026-12-18T22:20:40.435959+00:00",
+ "last_scan": 1797632440.435959,
+ "last_yellow": 1797632440.435959,
  "prev": {
   "008d3c": [
    -25.918005,
@@ -38516,96 +38516,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/AAL2569",
-   "hex": "ad5837",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>PA27</b> - AAL2569 (N959XV) over US West. Seen 127x in 1,853,817 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/0E300E0E",
-   "hex": "a6b16b",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>G150</b> - 0E300E0E (N530LD) over US West. Seen 305x in 1,853,950 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/TGC",
-   "hex": "7cf4bd",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>H269</b> - TGC (VH-TGC) over Australia. Seen 146x in 1,854,068 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AFR62NF",
-   "hex": "3950ce",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A318</b> - AFR62NF (F-GUGO) over W Europe. Seen 326x in 1,854,473 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/VDA515",
-   "hex": "152adf",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>IL76</b> - VDA515 (RA-76511) over Russia. Seen 98x in 1,854,639 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/TUP6458",
-   "hex": "14fa34",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>T204</b> - TUP6458 (RA-64052) over Russia. Seen 104x in 1,854,642 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SABLE5",
-   "hex": "ac9c03",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>UH1</b> - SABLE5 (N911SS) over US West. Seen 266x in 1,854,684 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UNIDENT",
-   "hex": "a98ac8",
-   "icon": "\ud83d\udef8",
-   "kind": "UAV",
-   "photo": true,
-   "text": "<b>UNIDENT</b> - unmanned aircraft at 11,975 ft over Gulf"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/PVV8760",
-   "hex": "504e60",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B742</b> - PVV8760 (ER-BAR) over Gulf. Seen 165x in 1,855,346 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAE9775",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAE9775</b> DWC-EBL-FRA (?)\n    foreign-to-foreign: EBL (IQ) \u2192 FRA (DE)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UPS249",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UPS249</b> SNN-DUB-CGN (B763)\n    foreign-to-foreign: SNN (IE) \u2192 DUB (IE); DUB (IE) \u2192 CGN (DE)"
-  }
- ],
+ "queue": [],
  "routes": {
   "AFR57UD": null,
   "AFR6734": null,
@@ -74322,7 +74233,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 31368,
+ "run": 31369,
  "seen": {
   "div:UAL1032": 1797625820.070356,
   "div:UAL1102": 1797627194.721514,
@@ -74398,7 +74309,7 @@
  "stats": {
   "diversions": 11,
   "emergencies": 5,
-  "finds": 43
+  "finds": 54
  },
  "type_counts": {
   "A109": 1778,
