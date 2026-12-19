@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1797656759.426638,
  "last_green": 1797609443.8631,
- "last_run": "2026-12-19T05:04:54.320736+00:00",
- "last_scan": 1797656694.320736,
- "last_yellow": 1797654799.586629,
+ "last_run": "2026-12-19T05:35:22.771345+00:00",
+ "last_scan": 1797658522.771345,
+ "last_yellow": 1797658522.771345,
  "prev": {
   "008187": [
    -28.16954,
@@ -34346,56 +34346,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/UTA743",
-   "hex": "151d52",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B735</b> - UTA743 (RA-73042) over Russia. Seen 403x in 1,867,818 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SDM6075",
-   "hex": "155c12",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>SU95</b> - SDM6075 (RA-89106) over Russia. Seen 277x in 1,867,821 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAE797",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAE797</b> DXB-CKY-DSS-DXB (B77W)\n    foreign-to-foreign: CKY (GN) \u2192 DSS (SN)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/PKJ",
-   "hex": "7c4d61",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>PAY2</b> - PKJ (VH-PKJ) over Australia. Seen 38x in 1,868,723 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/IXN",
-   "hex": "7c2bc9",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>E300</b> - IXN (VH-IXN) over Australia. Seen 290x in 1,868,755 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/IMX359",
-   "hex": "4b008b",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AT72</b> - IMX359 (HB-AFJ) over W Europe. Seen 261x in 1,868,882 observations"
-  }
- ],
+ "queue": [],
  "routes": {
   "AIC4BB": null,
   "AIC7FC": null,
@@ -70095,7 +70046,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 31571,
+ "run": 31572,
  "seen": {
   "div:UAL1070": 1797638629.68067,
   "div:UAL1084": 1797644666.080689,
@@ -70106,17 +70057,14 @@
   "div:UAL2175": 1797656063.503963,
   "div:UAL2225": 1797640190.732194,
   "div:UAL2247": 1797655750.710296,
-  "div:UAL2291": 1797636392.720256,
   "div:UAL2347": 1797640190.732194,
   "div:UAL2350": 1797654481.787358,
-  "div:UAL2449": 1797636392.720256,
   "div:UAL597": 1797641737.724549,
   "ff:TAY4PO": 1797638629.68067,
   "ff:TAY7CA": 1797638629.68067,
   "ff:TAY9SR": 1797640813.841675,
   "ff:THY169": 1797652277.932949,
   "ff:UAE248": 1797652595.38212,
-  "ff:UAE348": 1797635742.112303,
   "ff:UAE34E": 1797644666.080689,
   "ff:UAE5CL": 1797639573.974756,
   "ff:UAE6M": 1797652277.932949,
@@ -70138,7 +70086,6 @@
   "rare:781b2b": 1797641121.221426,
   "rare:7c02a1": 1797638940.634913,
   "rare:7c1599": 1797638940.634913,
-  "rare:7c17c9": 1797636747.453474,
   "rare:7c2a7e": 1797645950.97534,
   "rare:7c2bc9": 1797656380.510349,
   "rare:7c2ebf": 1797653225.81196,
@@ -70160,33 +70107,26 @@
   "rare:87cd1b": 1797637376.099828,
   "rare:a174f3": 1797652277.932949,
   "rare:a18421": 1797644666.080689,
-  "rare:a395e3": 1797636392.720256,
   "rare:a4b136": 1797644666.080689,
-  "rare:a4c0d8": 1797636392.720256,
   "rare:a86299": 1797644666.080689,
-  "rare:a9a2ab": 1797636392.720256,
   "rare:a9cb8c": 1797654481.787358,
   "rare:aa0955": 1797641737.724549,
   "rare:aa3c0b": 1797640190.732194,
   "rare:add660": 1797640190.732194,
   "rare:ae01d7": 1797641121.221426,
   "rare:ae0559": 1797652908.480174,
-  "rare:ae4b9e": 1797636392.720256,
-  "rare:ae4ba8": 1797636392.720256,
   "rare:c02de8": 1797652908.480174,
   "rare:c0868b": 1797641737.724549,
   "rare:c086fa": 1797640190.732194,
   "sqk7500:a23a02": 1797643139.377046,
-  "sqk7700:4073a0": 1797635742.112303,
   "sqk7700:49f08d": 1797637191.479803,
   "sqk7700:a11bc8": 1797651025.705748,
-  "uav:00000a": 1797636068.059946,
   "uav:a98ac8": 1797653854.893377
  },
  "stats": {
   "diversions": 25,
   "emergencies": 9,
-  "finds": 115
+  "finds": 121
  },
  "type_counts": {
   "A109": 1782,
