@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1797909788.278964,
  "last_green": 1797891565.371477,
- "last_run": "2026-12-22T01:32:04.320577+00:00",
- "last_scan": 1797902937.338864,
- "last_yellow": 1797901943.040642,
+ "last_run": "2026-12-22T03:52:25.661041+00:00",
+ "last_scan": 1797911545.661041,
+ "last_yellow": 1797911545.661041,
  "prev": {
   "0100a8": [
    25.35584,
@@ -27186,56 +27186,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/R8563",
-   "hex": "7cc3b7",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>EVSS</b> - R8563 (24-8563) over Australia. Seen 268x in 1,937,962 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AKJ912U",
-   "hex": "801831",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B732</b> - AKJ912U (VT-YBL) over India. Seen 2x in 1,938,108 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/ABR177",
-   "hex": "471a7f",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AT72</b> - ABR177 (HA-KAX) over W Europe. Seen 268x in 1,938,157 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UPS232",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UPS232</b> CGN-EMA-PHL (B763)\n    foreign-to-foreign: CGN (DE) \u2192 EMA (GB)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/FET9UWJI",
-   "hex": "af760e",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>E6</b> - FET9UWJI (?) over US Northeast. Seen 5x in 1,938,164 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAE34E",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAE34E</b> DXB-ATH-EWR (B77W)\n    foreign-to-foreign: ATH (GR) \u2192 EWR (US)"
-  }
- ],
+ "queue": [],
  "routes": {
   "AAL1367": null,
   "AAL1594": null,
@@ -62707,7 +62658,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 32643,
+ "run": 32644,
  "seen": {
   "div:UAL1070": 1797898844.445971,
   "div:UAL1084": 1797902937.338864,
@@ -62800,7 +62751,7 @@
  "stats": {
   "diversions": 7,
   "emergencies": 1,
-  "finds": 63
+  "finds": 69
  },
  "type_counts": {
   "A109": 1813,
