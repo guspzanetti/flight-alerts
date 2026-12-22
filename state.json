@@ -1,9 +1,9 @@
 {
- "last_feed_warn": 1797924927.066508,
+ "last_feed_warn": 1797928573.041977,
  "last_green": 1797891565.371477,
- "last_run": "2026-12-22T06:33:45.471888+00:00",
- "last_scan": 1797920973.099286,
- "last_yellow": 1797919075.274043,
+ "last_run": "2026-12-22T08:33:04.675868+00:00",
+ "last_scan": 1797928384.675868,
+ "last_yellow": 1797928384.675868,
  "prev": {
   "000001": [
    25.321884,
@@ -37971,64 +37971,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/KAC304",
-   "hex": "706066",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A338</b> - KAC304 (9K-APF) over Gulf. Seen 177x in 1,942,051 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/REV902",
-   "hex": "407117",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>F406</b> - REV902 (G-RVLX) over W Europe. Seen 305x in 1,942,176 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/ANE1332",
-   "hex": "345388",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>CRJX</b> - ANE1332 (EC-MPA) over W Europe. Seen 350x in 1,942,345 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/FDX1936",
-   "hex": "a9f6c2",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A30B</b> - FDX1936 (N741FD) over US Northeast. Seen 166x in 1,942,515 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/NHC",
-   "hex": "7c42ce",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>F100</b> - NHC (VH-NHC) over Australia. Seen 44x in 1,942,891 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/ZVM",
-   "hex": "7c8190",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>P750</b> - ZVM (VH-ZVM) over Australia. Seen 159x in 1,942,931 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SKP16",
-   "hex": "7c6276",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>DH8B</b> - SKP16 (VH-TQG) over Australia. Seen 352x in 1,942,943 observations"
-  }
- ],
+ "queue": [],
  "routes": {
   "ANA1083": null,
   "ANA1642": null,
@@ -73500,78 +73443,53 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 32733,
+ "run": 32734,
  "seen": {
-  "div:UAL1084": 1797902937.338864,
-  "div:UAL1904": 1797900394.249256,
   "div:UAL2350": 1797916871.997524,
   "div:UAL442": 1797916871.997524,
   "div:UAL794": 1797920027.47812,
   "ff:THY16": 1797916559.840036,
-  "ff:UAE34E": 1797902937.338864,
   "ff:UAL33": 1797915614.835661,
   "ff:UAL837": 1797917189.444635,
-  "ff:UPS232": 1797902937.338864,
   "rare:0092fa": 1797918130.866971,
   "rare:009fb2": 1797915929.275007,
-  "rare:0d08d4": 1797900085.054057,
   "rare:155be7": 1797917502.853897,
   "rare:155c5c": 1797917502.853897,
-  "rare:201053": 1797901635.144447,
-  "rare:20109e": 1797901635.144447,
   "rare:3451d8": 1797919075.274043,
   "rare:345388": 1797920656.863198,
   "rare:407117": 1797920656.863198,
-  "rare:471a7f": 1797902937.338864,
   "rare:49d66c": 1797917816.44349,
-  "rare:4b008f": 1797901014.607064,
-  "rare:504e48": 1797899775.914295,
   "rare:5080b3": 1797916240.688454,
   "rare:700007": 1797916240.688454,
   "rare:706066": 1797920027.47812,
   "rare:7c005d": 1797915614.835661,
-  "rare:7c1645": 1797900704.223366,
   "rare:7c1a76": 1797917189.444635,
   "rare:7c42ce": 1797920973.099286,
   "rare:7c498f": 1797917189.444635,
   "rare:7c4990": 1797917189.444635,
-  "rare:7c4cb4": 1797900704.223366,
   "rare:7c5d89": 1797917189.444635,
   "rare:7c6276": 1797920973.099286,
   "rare:7c6287": 1797915614.835661,
   "rare:7c6ae9": 1797915614.835661,
   "rare:7c7cc7": 1797917189.444635,
   "rare:7c8190": 1797920973.099286,
-  "rare:7cc3b7": 1797902259.611788,
-  "rare:801831": 1797902628.618835,
   "rare:840d6e": 1797915614.835661,
-  "rare:87c823": 1797901324.3113,
-  "rare:87c846": 1797901324.3113,
   "rare:87c85b": 1797915614.835661,
   "rare:87cd1a": 1797915614.835661,
-  "rare:87cd24": 1797901324.3113,
   "rare:87cde5": 1797917189.444635,
   "rare:896028": 1797916240.688454,
   "rare:89913f": 1797916871.997524,
   "rare:8a0a84": 1797917816.44349,
-  "rare:a18421": 1797900394.249256,
-  "rare:a1f3b5": 1797900394.249256,
   "rare:a4b136": 1797918444.173042,
-  "rare:a520a2": 1797900394.249256,
   "rare:a9f6c2": 1797920656.863198,
-  "rare:aa3c0b": 1797901943.040642,
   "rare:aa90a0": 1797917189.444635,
-  "rare:aaa120": 1797900394.249256,
-  "rare:ae4cf7": 1797900394.249256,
-  "rare:af760e": 1797902937.338864,
-  "sqk7700:151fc6": 1797902628.618835,
   "sqk7700:ae050a": 1797918005.67349,
   "uav:a98ac8": 1797916240.688454
  },
  "stats": {
   "diversions": 10,
   "emergencies": 2,
-  "finds": 98
+  "finds": 105
  },
  "type_counts": {
   "A109": 1817,
