@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1798032714.129754,
  "last_green": 1797984314.615461,
- "last_run": "2026-12-23T13:30:51.401607+00:00",
- "last_scan": 1798032651.401607,
- "last_yellow": 1798030444.964696,
+ "last_run": "2026-12-23T13:53:08.276642+00:00",
+ "last_scan": 1798033988.276642,
+ "last_yellow": 1798033988.276642,
  "prev": {
   "008129": [
    -26.32988,
@@ -38531,104 +38531,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/CGI116",
-   "hex": "4caf3a",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A189</b> - CGI116 (EI-IRT) over W Europe. Seen 370x in 1,955,214 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/GIIAL",
-   "hex": "4069d7",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>WT9</b> - GIIAL (G-GCJH) over W Europe. Seen 331x in 1,955,340 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/JSF247",
-   "hex": "472fd4",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>C650</b> - JSF247 (HA-SCY) over W Europe. Seen 412x in 1,955,540 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/HKS74",
-   "hex": "407460",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>EC75</b> - HKS74 (G-EMEB) over W Europe. Seen 292x in 1,955,635 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/ANE45CZ",
-   "hex": "34368c",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>CRJX</b> - ANE45CZ (EC-LJX) over W Europe. Seen 355x in 1,955,640 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/NCG01",
-   "hex": "c04a7d",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>DH8A</b> - NCG01 (C-GCFK) over W Europe. Seen 236x in 1,955,771 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAE9918",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAE9918</b> VCP-UIO-BQN-AMS-DWC (B77L)\n    foreign-to-foreign: VCP (BR) \u2192 UIO (EC); UIO (EC) \u2192 BQN (PR); BQN (PR) \u2192 AMS (NL)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/FRG1364",
-   "hex": "ac670d",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>BE99</b> - FRG1364 (N899CZ) over US Northeast. Seen 416x in 1,955,929 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AMF1544",
-   "hex": "a16dd7",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>BE99</b> - AMF1544 (N191WA) over US Northeast. Seen 417x in 1,956,389 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AMF1074",
-   "hex": "a6609b",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>BE99</b> - AMF1074 (N51RP) over US Northeast. Seen 418x in 1,956,391 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UPS105",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UPS105</b> PVG-KIX-ANC-SDF (B763)\n    foreign-to-foreign: PVG (CN) \u2192 KIX (JP)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UPS118",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UPS118</b> NRT-SZX (B763)\n    foreign-to-foreign: NRT (JP) \u2192 SZX (CN)"
-  }
- ],
+ "queue": [],
  "routes": {
   "ACA7246": null,
   "DAL590": null,
@@ -74100,7 +74003,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 32965,
+ "run": 32966,
  "seen": {
   "div:UAL1971": 1798027315.351685,
   "div:UAL362": 1798027315.351685,
@@ -74146,7 +74049,7 @@
  "stats": {
   "diversions": 8,
   "emergencies": 3,
-  "finds": 74
+  "finds": 86
  },
  "type_counts": {
   "A109": 1834,
