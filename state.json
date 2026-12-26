@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1798317874.405206,
  "last_green": 1798257605.989181,
- "last_run": "2026-12-26T20:43:30.999784+00:00",
- "last_scan": 1798317810.999784,
- "last_yellow": 1798315919.101747,
+ "last_run": "2026-12-26T21:10:52.318014+00:00",
+ "last_scan": 1798319452.318014,
+ "last_yellow": 1798319452.318014,
  "prev": {
   "000001": [
    24.595654,
@@ -32581,88 +32581,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/TFF965",
-   "hex": "a23c70",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>HA4T</b> - TFF965 (N243PG) over US Northeast. Seen 137x in 1,997,595 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/NJM927",
-   "hex": "acd866",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>G150</b> - NJM927 (N927CJ) over US Northeast. Seen 329x in 1,997,736 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/NJM285",
-   "hex": "a2e125",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>G150</b> - NJM285 (N285GA) over US Northeast. Seen 330x in 1,997,799 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/THY6017",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>THY6017</b> SGN-KHI-IST (B77L)\n    foreign-to-foreign: SGN (VN) \u2192 KHI (PK)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/ACA598",
-   "hex": "c01407",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>DH3T</b> - ACA598 (C-FHPE) over US West. Seen 1x in 1,998,415 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SKP11",
-   "hex": "7c6276",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>DH8B</b> - SKP11 (VH-TQG) over Australia. Seen 359x in 1,998,897 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/R8206",
-   "hex": "7cc43a",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>PNR3</b> - R8206 (24-8026) over Australia. Seen 70x in 1,998,916 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/ANE15ZW",
-   "hex": "345687",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>CRJX</b> - ANE15ZW (EC-MTZ) over W Europe. Seen 365x in 1,999,219 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AFR36RG",
-   "hex": "3950cc",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A318</b> - AFR36RG (F-GUGM) over W Europe. Seen 346x in 1,999,249 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/RCH1861",
-   "hex": "ae0580",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>C5M</b> - RCH1861 (87-0035) over W Europe. Seen 247x in 1,999,300 observations"
-  }
- ],
+ "queue": [],
  "routes": {
   "AFL1187": null,
   "AFL1487": null,
@@ -68002,7 +67921,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 33801,
+ "run": 33802,
  "seen": {
   "div:UAL2403": 1798312775.93044,
   "div:UAL2461": 1798316553.437158,
@@ -68041,7 +67960,7 @@
  "stats": {
   "diversions": 13,
   "emergencies": 1,
-  "finds": 62
+  "finds": 72
  },
  "type_counts": {
   "A109": 1862,
