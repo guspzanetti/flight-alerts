@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1798439742.105468,
  "last_green": 1798430806.60729,
- "last_run": "2026-12-28T05:34:03.560560+00:00",
- "last_scan": 1798435793.907659,
- "last_yellow": 1798434232.182025,
+ "last_run": "2026-12-28T07:15:05.236938+00:00",
+ "last_scan": 1798442105.236938,
+ "last_yellow": 1798442105.236938,
  "prev": {
   "000001": [
    24.758125,
@@ -29176,72 +29176,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/ZSODI",
-   "hex": "0092d2",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>UH1</b> - ZSODI (ZS-HCR) over S Africa. Seen 281x in 2,039,696 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAE256",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAE256</b> MEX-BCN-DXB (B77L)\n    foreign-to-foreign: MEX (MX) \u2192 BCN (ES)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SUO",
-   "hex": "7c5dfe",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>GLIM</b> - SUO (VH-SUO) over Australia. Seen 326x in 2,040,213 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/PE824",
-   "hex": "7c499c",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>JS32</b> - PE824 (VH-OTQ) over Australia. Seen 442x in 2,040,217 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/LIFE21",
-   "hex": "7c5d89",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>BK17</b> - LIFE21 (VH-SRF) over Australia. Seen 190x in 2,040,280 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/PVV8765",
-   "hex": "504e48",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B742</b> - PVV8765 (ER-BAT) over SE Asia. Seen 175x in 2,040,509 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/2027D",
-   "hex": "8623d6",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>EC25</b> - 2027D (JA62HC) over Japan. Seen 95x in 2,040,712 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAL837",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAL837</b> SFO-NRT-KHH (B77W)\n    foreign-to-foreign: NRT (JP) \u2192 KHH (TW)"
-  }
- ],
+ "queue": [],
  "routes": {
   "AIC2116": null,
   "CES2577": null,
@@ -64337,80 +64272,49 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 34496,
+ "run": 34497,
  "seen": {
   "div:UAL1284": 1798431116.731216,
-  "div:UAL1402": 1798419451.511514,
   "div:UAL1606": 1798432677.989909,
   "div:UAL1799": 1798431116.731216,
   "div:UAL2033": 1798433300.205785,
-  "div:UAL2225": 1798417283.315506,
   "div:UAL2247": 1798432989.121301,
-  "div:UAL3774": 1798415738.14989,
-  "div:UAL483": 1798415738.14989,
   "div:UAL698": 1798431116.731216,
-  "ff:THY168": 1798418834.646015,
-  "ff:THY52": 1798420070.335152,
   "ff:UAE247": 1798434232.182025,
   "ff:UAE256": 1798434859.231581,
   "ff:UAE348": 1798434232.182025,
-  "ff:UAE34E": 1798419451.511514,
-  "ff:UAE5CL": 1798418834.646015,
   "ff:UAL33": 1798433611.365662,
   "ff:UAL837": 1798435793.907659,
-  "ff:UPS124": 1798416666.287376,
   "rare:0092d2": 1798434550.332268,
   "rare:058071": 1798434232.182025,
   "rare:0d0a20": 1798421307.137937,
-  "rare:0d0e26": 1798419142.734889,
   "rare:14fa34": 1798432367.34289,
-  "rare:152c2a": 1798415120.410957,
   "rare:157765": 1798420687.10467,
   "rare:201053": 1798420687.10467,
   "rare:504e48": 1798435793.907659,
-  "rare:6000a2": 1798416976.294766,
-  "rare:7000a1": 1798417283.315506,
   "rare:706067": 1798434232.182025,
-  "rare:70606b": 1798415120.410957,
-  "rare:7c0fa2": 1798416048.447501,
   "rare:7c1298": 1798433611.365662,
   "rare:7c1fdf": 1798433611.365662,
-  "rare:7c2b7e": 1798414502.543876,
-  "rare:7c42ce": 1798419760.683136,
-  "rare:7c4511": 1798416048.447501,
   "rare:7c499c": 1798435171.501578,
   "rare:7c4e0e": 1798431431.070188,
-  "rare:7c5b28": 1798416048.447501,
   "rare:7c5d89": 1798435171.501578,
   "rare:7c5dfe": 1798435171.501578,
-  "rare:7c61ad": 1798419760.683136,
   "rare:7c6276": 1798431431.070188,
   "rare:7c6287": 1798431431.070188,
-  "rare:7c68db": 1798414502.543876,
   "rare:7c6ae9": 1798433611.365662,
   "rare:7c774a": 1798433611.365662,
-  "rare:7cc42c": 1798418217.422228,
-  "rare:7cc5ef": 1798418217.422228,
-  "rare:840d6e": 1798414502.543876,
-  "rare:8413fa": 1798416666.287376,
-  "rare:84c419": 1798420377.241475,
-  "rare:850edc": 1798416666.287376,
   "rare:8623d6": 1798435793.907659,
-  "rare:87c832": 1798420377.241475,
   "rare:87c846": 1798432057.089991,
   "rare:a4ad7f": 1798431116.731216,
   "rare:a4b136": 1798432677.989909,
-  "rare:ac27c1": 1798417283.315506,
   "rare:ae0581": 1798433300.205785,
   "sqk7500:49f08d": 1798431740.463027,
-  "uav:00000a": 1798415429.15734,
-  "uav:a00001": 1798419142.734889,
   "uav:a98ace": 1798432677.989909
  },
  "stats": {
   "diversions": 6,
   "emergencies": 1,
-  "finds": 18
+  "finds": 26
  },
  "type_counts": {
   "A109": 1882,
