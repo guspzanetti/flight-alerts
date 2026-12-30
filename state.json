@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1798613753.418817,
  "last_green": 1798604734.357074,
- "last_run": "2026-12-30T05:54:08.278726+00:00",
- "last_scan": 1798610048.278726,
- "last_yellow": 1798608170.923605,
+ "last_run": "2026-12-30T07:08:03.003732+00:00",
+ "last_scan": 1798614483.003732,
+ "last_yellow": 1798614483.003732,
  "prev": {
   "000001": [
    24.721682,
@@ -28491,80 +28491,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/@@@@@@@@",
-   "hex": "851d2c",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>D228</b> - @@@@@@@@ (JA34CA) over Japan. Seen 463x in 2,073,983 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAL33",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAL33</b> CEB-NRT-LAX (B38M)\n    foreign-to-foreign: CEB (PH) \u2192 NRT (JP)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UAL837",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>UAL837</b> SFO-NRT-KHH (B77W)\n    foreign-to-foreign: NRT (JP) \u2192 KHH (TW)"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UYV",
-   "hex": "7c68b5",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>AEST</b> - UYV (VH-UYV) over Australia. Seen 256x in 2,074,123 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UTA376",
-   "hex": "151d56",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B735</b> - UTA376 (RA-73046) over Russia. Seen 430x in 2,074,170 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SDM6170",
-   "hex": "155c24",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>SU95</b> - SDM6170 (RA-89124) over Russia. Seen 311x in 2,074,171 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SKP132",
-   "hex": "7c6276",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>DH8B</b> - SKP132 (VH-TQG) over Australia. Seen 373x in 2,074,891 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/PE889",
-   "hex": "7c499c",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>JS32</b> - PE889 (VH-OTQ) over Australia. Seen 453x in 2,074,909 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/THY215",
-   "hex": null,
-   "icon": "\ud83c\udf0d",
-   "kind": "ROUTE",
-   "photo": false,
-   "text": "<b>THY215</b> IST-GRU-SCL (A359)\n    foreign-to-foreign: GRU (BR) \u2192 SCL (CL)"
-  }
- ],
+ "queue": [],
  "routes": {
   "ANZ231": null,
   "BAW16": null,
@@ -63439,7 +63366,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 35094,
+ "run": 35095,
  "seen": {
   "div:UAL1017": 1798594534.959615,
   "div:UAL1084": 1798593535.182498,
@@ -63451,13 +63378,11 @@
   "div:UAL442": 1798608170.923605,
   "div:UAL589T": 1798605986.124623,
   "div:UAL639": 1798608170.923605,
-  "ff:THY168": 1798590719.380719,
   "ff:THY215": 1798610048.278726,
   "ff:UAE247": 1798605986.124623,
   "ff:UAE248": 1798604734.357074,
   "ff:UAE348": 1798607546.54438,
   "ff:UAE34E": 1798593535.182498,
-  "ff:UAE5CL": 1798591339.764781,
   "ff:UAE6M": 1798605986.124623,
   "ff:UAE9753": 1798593850.135075,
   "ff:UAL33": 1798608485.198343,
@@ -63466,58 +63391,33 @@
   "ff:UPS151": 1798604734.357074,
   "ff:UPS232": 1798594534.959615,
   "ff:UPS248": 1798605050.560189,
-  "ff:UPS64": 1798592279.440207,
   "rare:009569": 1798605675.308653,
   "rare:14fc25": 1798607237.695117,
   "rare:151d56": 1798608797.215919,
   "rare:155c24": 1798608797.215919,
   "rare:471a7f": 1798593535.182498,
   "rare:4b008f": 1798594534.959615,
-  "rare:504e60": 1798591339.764781,
   "rare:508003": 1798593850.135075,
-  "rare:50801c": 1798589162.981393,
-  "rare:7000a1": 1798589162.981393,
-  "rare:706067": 1798589162.981393,
-  "rare:70606b": 1798589162.981393,
   "rare:7c0d19": 1798604734.357074,
-  "rare:7c0d6e": 1798592279.440207,
-  "rare:7c28ee": 1798590096.476589,
-  "rare:7c4990": 1798590096.476589,
   "rare:7c499c": 1798610048.278726,
-  "rare:7c61ad": 1798590096.476589,
   "rare:7c6276": 1798610048.278726,
-  "rare:7c6287": 1798590096.476589,
   "rare:7c68b5": 1798608485.198343,
   "rare:7c8190": 1798606925.708646,
-  "rare:801831": 1798589162.981393,
-  "rare:841066": 1798590719.380719,
-  "rare:845f65": 1798592279.440207,
   "rare:851d2c": 1798608485.198343,
-  "rare:863b10": 1798592279.440207,
   "rare:8a0a84": 1798607546.54438,
-  "rare:a16dd7": 1798589784.12785,
-  "rare:a1806a": 1798591969.416087,
   "rare:a4ad7f": 1798608170.923605,
-  "rare:a520a2": 1798591339.764781,
   "rare:a6881a": 1798593850.135075,
-  "rare:a8e60e": 1798591969.416087,
   "rare:aa3c0b": 1798592906.763517,
-  "rare:ab3117": 1798589784.12785,
-  "rare:add660": 1798589784.12785,
-  "rare:ae1766": 1798591339.764781,
   "rare:ae222f": 1798593535.182498,
   "rare:ae4b37": 1798592906.763517,
   "rare:ae4b47": 1798605986.124623,
-  "rare:ae4b57": 1798589784.12785,
-  "rare:ae4b6f": 1798589784.12785,
   "rare:ae5c35": 1798605986.124623,
-  "rare:c0140a": 1798589784.12785,
   "sqk7500:4984c4": 1798609923.034391
  },
  "stats": {
   "diversions": 4,
   "emergencies": 1,
-  "finds": 11
+  "finds": 20
  },
  "type_counts": {
   "A109": 1901,
