@@ -1,9 +1,9 @@
 {
  "last_feed_warn": 1798906810.754087,
  "last_green": 1798865746.951455,
- "last_run": "2027-01-02T13:17:41.509423+00:00",
- "last_scan": 1798895736.204324,
- "last_yellow": 1798894170.612365,
+ "last_run": "2027-01-02T16:30:17.053102+00:00",
+ "last_scan": 1798907417.053102,
+ "last_yellow": 1798907417.053102,
  "prev": {
   "008081": [
    -25.494193,
@@ -27346,56 +27346,7 @@
    1792833556.333722
   ]
  },
- "queue": [
-  {
-   "fr24": "https://www.flightradar24.com/RSD137",
-   "hex": "14fc09",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>T204</b> - RSD137 (RA-64521) over Russia. Seen 122x in 2,126,988 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SDM6031",
-   "hex": "155c18",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>SU95</b> - SDM6031 (RA-89112) over Russia. Seen 317x in 2,126,989 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/UTA744",
-   "hex": "151d58",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>B735</b> - UTA744 (RA-73048) over Russia. Seen 435x in 2,126,990 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/SDM6495",
-   "hex": "155c29",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>SU95</b> - SDM6495 (RA-89129) over Russia. Seen 318x in 2,126,991 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/CCA475",
-   "hex": "782443",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>A19N</b> - CCA475 (B-32S3) over SE Asia. Seen 64x in 2,127,117 observations"
-  },
-  {
-   "fr24": "https://www.flightradar24.com/AMF1546",
-   "hex": "a1718e",
-   "icon": "\u2728",
-   "kind": "RARE",
-   "photo": true,
-   "text": "<b>BE99</b> - AMF1546 (N192WA) over US Northeast. Seen 478x in 2,127,625 observations"
-  }
- ],
+ "queue": [],
  "routes": {
   "AAL1003": null,
   "AAL1353": null,
@@ -62083,7 +62034,7 @@
   "YUBTC": null,
   "Z3MKD": null
  },
- "run": 36111,
+ "run": 36112,
  "seen": {
   "div:UAL362": 1798894170.612365,
   "ff:THY181": 1798893860.776307,
@@ -62132,7 +62083,7 @@
  "stats": {
   "diversions": 5,
   "emergencies": 6,
-  "finds": 56
+  "finds": 62
  },
  "type_counts": {
   "A109": 1925,
